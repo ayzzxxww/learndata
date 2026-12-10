@@ -3,7 +3,7 @@ services:
     name: learndata
     runtime: docker
     region: frankfurt
-    plan: starter
+    plan: free
     healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
@@ -19,6 +19,6 @@ services:
 databases:
   - name: learndata-db
     region: frankfurt
-    plan: basic-256mb
+    plan: free
     postgresMajorVersion: "16"
     ipAllowList: []
